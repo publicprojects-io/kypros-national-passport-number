@@ -1,0 +1,51 @@
+{
+  "identifier": "kypros-national-passport-number",
+  "crate": "kypros-national-passport-number",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "K12345678",
+      "expected": "Ok",
+      "compact": "K12345678"
+    },
+    {
+      "id": "TV-2",
+      "input": "E123456",
+      "expected": "Ok",
+      "compact": "E123456"
+    },
+    {
+      "id": "TV-3",
+      "input": "E12345678",
+      "expected": "Length",
+      "compact": "E12345678"
+    },
+    {
+      "id": "TV-4",
+      "input": "X1234567",
+      "expected": "Structure",
+      "compact": "X1234567"
+    },
+    {
+      "id": "TV-5",
+      "input": "§12345678",
+      "expected": "Characters",
+      "compact": "§12345678"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "K12345678",
+      "compact": "K12345678"
+    }
+  ]
+}

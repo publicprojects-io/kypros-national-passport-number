@@ -1,0 +1,28 @@
+# Inputs for one national personal identifier: metadata, ownership and worked vectors.
+# Hand-written. The validators are in defs/; everything else in this directory is generated.
+slug = "kypros-national-passport-number"
+crate = "kypros-national-passport-number"
+owner_team = "publicprojects-io/kypros-national-passport-number-maintainers"
+
+# Worked vectors imported from the Lily Design System: [input, "ok" or the failure reason].
+vectors = [
+]
+
+[country]
+name = "Κύπρος / Kıbrıs"
+name_en = "Kypros"
+iso = "CY"
+
+[identifier]
+name = "Αριθμός Διαβατηρίου / Pasaport Numarası"
+name_en = "Kypros Passport Number"
+reference_title = "Cypriot passport"
+reference_url = "https://en.wikipedia.org/wiki/Cypriot_passport"
+description = "Passports issued before 13 December 2010 use the letter 'E' followed by six digits (e.g. E123456); biometric passports issued after that date use the letter 'K' followed by eight digits (e.g. K12345678)."
+where_found = "Kypros passport issued by the Civil Registry Department of the Ministry of the Interior."
+format = "passports before 13/12/2010 begin with 'E' followed by 6 digits (e.g. E123456); biometric passports issued after 13/12/2010 begin with 'K' followed by 8 digits (e.g. K12345678)."
+
+# Status of this identifier's validator in the Lily Design System (shared/national-identifiers.ts).
+[lily]
+status = "open"
+detail = "no validator yet (tasks.md P43-T3)"
