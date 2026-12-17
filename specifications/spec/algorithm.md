@@ -1,7 +1,7 @@
 ---
 title: "Algorithm: Kypros Passport Number (Kypros)"
 identifier: kypros-national-passport-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -131,5 +131,5 @@ function is_upper_alnum(s):
 
 ## Source
 
-The reference implementation is section `kypros-national-passport-number` of `generator/defs/kypros-national-passport-number/defs/rust.rs` in the Rust
+The reference implementation is section `kypros-national-passport-number` of `kypros-national-passport-number/defs/rust.rs` in the Rust
 generator, emitted as the crate [`kypros-national-passport-number`](https://github.com/publicprojects-io/kypros-national-passport-number/tree/main/implementations/rust).

@@ -33,7 +33,7 @@ whether it was issued, and to whom.
 Add the package to your `build.zig.zon` under the name `kypros_national_passport_number`:
 
 ```sh
-zig fetch --save=kypros_national_passport_number https://github.com/publicprojects-io/kypros-national-passport-number/releases/download/implementations/zig/v0.1.0/kypros-national-passport-number-with-zig-0.1.0.tar.gz
+zig fetch --save=kypros_national_passport_number https://github.com/publicprojects-io/kypros-national-passport-number/releases/download/implementations/zig/v0.1.1/kypros-national-passport-number-with-zig-0.1.1.tar.gz
 ```
 
 Then import its module in `build.zig`:

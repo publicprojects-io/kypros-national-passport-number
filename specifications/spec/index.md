@@ -1,7 +1,7 @@
 ---
 title: "Specification: Kypros Passport Number (Kypros)"
 identifier: kypros-national-passport-number
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Kypros Passport Number — Αριθμός Διαβατηρίου / Pasaport Numarası |
 | Country | Kypros (Κύπρος / Kıbrıs), ISO 3166 code `CY` |
 | Slug | `kypros-national-passport-number` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`kypros-national-passport-number`](https://github.com/publicprojects-io/kypros-national-passport-number/tree/main/implementations/rust) (Rust) |
 

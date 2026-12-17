@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(kypros_national_passport_number
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Kypros Passport Number of Kypros"
   HOMEPAGE_URL "https://github.com/publicprojects-io/kypros-national-passport-number/tree/main/implementations/cpp"
   LANGUAGES CXX)
